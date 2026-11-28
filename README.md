@@ -2,14 +2,14 @@
 
 Management Engineering at the University of Waterloo. SWE intern at Amazon. Founder of [Wat2Do](https://wat2do.io). Looking for **new grad 2027** SWE roles.
 
-| 1,306 | 866 | 405 | 812 |
+| 5,200+ | 1,100+ | 1,306 | 405 |
 |:---:|:---:|:---:|:---:|
-| contributions this year | commits this year | pull requests opened | commits to Wat2Do |
+| Wat2Do users | Wat2Do users last week | GitHub contributions this year | pull requests opened |
 
 ### 🔨 Building now
 
 **[Wat2Do](https://wat2do.io)** ([wat2dov2/wat2do-ui](https://github.com/wat2dov2/wat2do-ui))
-Finds every University of Waterloo club event by scraping club Instagram accounts, so students can browse, search and filter what's on, plus get a daily email digest.
+5,200+ users, 1,100+ in the last week. Finds every University of Waterloo club event by scraping club Instagram accounts, so students can browse, search and filter what's on, plus get a daily email digest.
 337 PRs and 812 commits from me this year.
 
 ### ✅ Built
